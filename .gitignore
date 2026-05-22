@@ -1,0 +1,4 @@
+node_modules/
+Excel_files/
+json_files/
+*.log
